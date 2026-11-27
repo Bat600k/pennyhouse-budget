@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Pennyhouse: a calm, private household budget. Plan the month, track spending, pay bills on time and grow your savings, all offline in your browser.">
+  <meta name="theme-color" content="#0f3d3e">
+  <title>Pennyhouse · Household budget</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f3d3e'/%3E%3Cpath d='M8 15 16 8l8 7v9H8z' fill='%23f2b880'/%3E%3Ccircle cx='16' cy='18' r='3.2' fill='%230f3d3e'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#/">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9"/><path d="M8 15 16 8l8 7v9H8z"/><circle cx="16" cy="18" r="3.2"/></svg>
+        <span class="brand-name">Pennyhouse</span>
+      </a>
+      <nav class="nav" id="nav"></nav>
+      <div class="sidebar-foot" id="household-card"></div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-controls="sidebar" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <div class="topbar-title">
+          <p class="eyebrow" id="page-eyebrow"></p>
+          <h1 id="page-title">Overview</h1>
+        </div>
+        <div class="topbar-actions">
+          <button class="btn btn-primary" id="quick-add" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add transaction</span>
+          </button>
+        </div>
+      </header>
+      <main class="main" id="main" tabindex="-1">
+        <p class="loading">Opening your budget…</p>
+      </main>
+    </div>
+  </div>
+  <nav class="tabbar" id="tabbar" aria-label="Quick navigation"></nav>
+  <div class="scrim" id="scrim" hidden></div>
+  <div class="toast-region" id="toasts" role="status" aria-live="polite"></div>
+</body>
+</html>
